@@ -10,7 +10,7 @@ This page describes version 0.1.1 of the cards.
 
 These cards are part of [WHARP](https://github.com/MrEcosse/WHARP), the Wireless Home Assistant Remote Project, and need its Router and Send Key blueprints.
 
-Use it to set up and test WHARP before a physical remote arrives, to demonstrate it, or as a second remote on a phone or tablet.
+Use it to [set up and test WHARP](https://github.com/MrEcosse/WHARP/blob/main/docs/installation.md) before you buy a physical remote, to demonstrate it, or as a second remote on a phone or tablet.
 
 ```
 Dashboard card  ->  WHARP - Send Key  ->  Router  ->  Device Mapper  ->  device
