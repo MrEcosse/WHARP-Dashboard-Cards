@@ -188,6 +188,10 @@ cards:
 - **Keys still follow the Router's rules.** While the system is off, most keys do nothing unless you have changed *Ignore keys while off*. Press Power or choose an activity first.
 - **The activity keys set the Activity Selector directly**, and the Start and Off Activity automations do the rest.
 
+## Other WHARP remotes
+
+The same Send Key script and Activity Selector also work with [Tessera wall panels](https://github.com/MrEcosse/WHARP/blob/main/docs/software-remote.md#tessera-wall-panels), using the [AV wall panel controls](https://github.com/MrEcosse/Tessera-Plugin-AV-Wall-Panel-Controls) plugin, and with the [Sources page](https://github.com/MrEcosse/MASS/blob/dev/docs/guide/sources.md) on a [MASS display](https://github.com/MrEcosse/WHARP/blob/main/docs/software-remote.md#mass-displays). Use any mix of them in a room.
+
 ## Troubleshooting
 
 | Problem | Likely cause and fix |
