@@ -21,7 +21,7 @@
  * https://github.com/MrEcosse/WHARP-Dashboard-Cards
  */
 
-const VERSION = "0.1.1";
+const VERSION = "1.0.0";
 
 // ------------------------------------------------------------------------------- key names
 // WHARP key name -> how it looks. Names are those in docs/key-names.md. Any other name still
